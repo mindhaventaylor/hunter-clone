@@ -1,0 +1,28 @@
+{
+  "emails": [
+    {
+      "id": "1",
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@techcorp.com",
+      "position": "CEO",
+      "company": "TechCorp",
+      "domain": "techcorp.com",
+      "confidence": 95,
+      "verified": true,
+      "sources": 8
+    },
+    {
+      "id": "2",
+      "firstName": "Sarah",
+      "lastName": "Johnson",
+      "email": "s.johnson@techcorp.com",
+      "position": "VP of Marketing",
+      "company": "TechCorp",
+      "domain": "techcorp.com",
+      "confidence": 92,
+      "verified": true,
+      "sources": 6
+    }
+  ]
+}

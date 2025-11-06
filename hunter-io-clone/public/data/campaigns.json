@@ -1,0 +1,19 @@
+{
+  "campaigns": [
+    {
+      "id": "1",
+      "name": "Q4 Outreach Campaign",
+      "status": "active",
+      "created": "2025-10-01T10:00:00Z",
+      "sent": 1250,
+      "delivered": 1200,
+      "opened": 480,
+      "clicked": 120,
+      "replied": 45,
+      "bounced": 50,
+      "openRate": 40,
+      "clickRate": 10,
+      "replyRate": 3.75
+    }
+  ]
+}

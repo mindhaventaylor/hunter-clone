@@ -1,0 +1,61 @@
+{
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "price": 0,
+      "period": "month",
+      "credits": 50,
+      "emailAccounts": 1,
+      "recipientsPerCampaign": 500,
+      "features": ["50 credits/month", "1 email account", "500 recipients/campaign", "Email Finder", "Email Verifier"]
+    },
+    {
+      "id": "starter",
+      "name": "Starter",
+      "price": 34,
+      "period": "month",
+      "credits": 2000,
+      "yearlyCredits": 24000,
+      "emailAccounts": 3,
+      "recipientsPerCampaign": 5000,
+      "popular": false,
+      "features": ["24,000 credits/year", "3 email accounts", "5,000 recipients/campaign", "All Free features", "AI Writing Assistant"]
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "price": 104,
+      "period": "month",
+      "credits": 10000,
+      "yearlyCredits": 120000,
+      "emailAccounts": 10,
+      "recipientsPerCampaign": 25000,
+      "popular": true,
+      "features": ["120,000 credits/year", "10 email accounts", "25,000 recipients/campaign", "All Starter features", "Team collaboration"]
+    },
+    {
+      "id": "scale",
+      "name": "Scale",
+      "price": 209,
+      "period": "month",
+      "credits": 25000,
+      "yearlyCredits": 300000,
+      "emailAccounts": 20,
+      "recipientsPerCampaign": 100000,
+      "popular": false,
+      "features": ["300,000 credits/year", "20 email accounts", "100,000 recipients/campaign", "All Growth features", "API access"]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": null,
+      "period": "custom",
+      "credits": "Custom",
+      "emailAccounts": "Unlimited",
+      "recipientsPerCampaign": "Unlimited",
+      "popular": false,
+      "features": ["Custom credits", "Unlimited email accounts", "Unlimited recipients", "All Scale features", "SSO & advanced security"]
+    }
+  ]
+}

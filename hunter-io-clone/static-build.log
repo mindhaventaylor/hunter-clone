@@ -1,0 +1,32 @@
+
+> hunter-io-clone@0.1.0 build /workspace/hunter-io-clone
+> next build
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./app/page.tsx:145:39
+Type error: Type '{ hidden: { y: number; opacity: number; }; visible: { y: number; opacity: number; transition: { duration: number; ease: string; }; }; }' is not assignable to type 'Variants'.
+  Property 'visible' is incompatible with index signature.
+    Type '{ y: number; opacity: number; transition: { duration: number; ease: string; }; }' is not assignable to type 'Variant'.
+      Type '{ y: number; opacity: number; transition: { duration: number; ease: string; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ y: number; opacity: number; transition: { duration: number; ease: string; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ duration: number; ease: string; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ duration: number; ease: string; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ duration: number; ease: string; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'ease' are incompatible.
+                    Type 'string' is not assignable to type 'Easing | Easing[] | undefined'.
+
+[0m [90m 143 |[39m               { label[33m:[39m [32m'Active users'[39m[33m,[39m value[33m:[39m counts[33m.[39musers[33m,[39m suffix[33m:[39m [32m'M+'[39m }[33m,[39m[0m
+[0m [90m 144 |[39m             ][33m.[39mmap((stat[33m,[39m index) [33m=>[39m ([0m
+[0m[31m[1m>[22m[39m[90m 145 |[39m               [33m<[39m[33mmotion[39m[33m.[39mdiv key[33m=[39m{index} variants[33m=[39m{itemVariants}[33m>[39m[0m
+[0m [90m     |[39m                                       [31m[1m^[22m[39m[0m
+[0m [90m 146 |[39m                 [33m<[39m[33mAnimatedCard[39m className[33m=[39m[32m"text-center"[39m delay[33m=[39m{index [33m*[39m [35m0.1[39m}[33m>[39m[0m
+[0m [90m 147 |[39m                   [33m<[39m[33mdiv[39m className[33m=[39m[32m"text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-2"[39m[33m>[39m[0m
+[0m [90m 148 |[39m                     {[33mMath[39m[33m.[39mfloor(stat[33m.[39mvalue)}{stat[33m.[39msuffix}[0m
+ ELIFECYCLE  Command failed with exit code 1.
